@@ -1,5 +1,7 @@
 # Tutorial 4: Directives + Nexus Walkthrough
 
+> **Audience companions:** [docs/audiences/README.md](../audiences/README.md) — **Core-04**.
+
 ## Goal
 
 Run a full intent-resolution cycle with `UtahSingularityNexus`.

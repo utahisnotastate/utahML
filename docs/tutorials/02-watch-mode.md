@@ -1,5 +1,7 @@
 # Tutorial 2: Continuous Watch Mode
 
+> **Audience companions:** [docs/audiences/README.md](../audiences/README.md) — **Core-02**.
+
 ## Goal
 
 Enable save-triggered auto-mutation in a target folder.

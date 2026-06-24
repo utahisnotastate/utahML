@@ -53,8 +53,10 @@ Audience-specific paths:
 - New to programming: `docs/non-technical/new-programmer-quickstart.md`
 - New to ML: `docs/non-technical/new-to-ml-guide.md`
 - Migration from linter-only workflows: `docs/technical/migration-from-linters.md`
+- **All roles (child, CEO, professor, developer, front-end, …):** `docs/audiences/README.md`
+- **Every file explained:** `docs/reference/FILE-REFERENCE.md`
 
-Hands-on tutorials:
+Hands-on tutorials (core):
 
 - `docs/tutorials/01-first-wish-mutation.md`
 - `docs/tutorials/02-watch-mode.md`
@@ -63,6 +65,18 @@ Hands-on tutorials:
 - `docs/tutorials/05-immunity-kernel-and-deploy.md`
 - `docs/tutorials/06-zeo-architect-patterns.md`
 - `docs/tutorials/07-formon-cycle-pipeline.md` — unified `execute_formon_cycle` SOTA pipeline
+
+**Utah-Flux GUI tutorials (08–12):**
+
+- `docs/tutorials/gui/08-utah-flux-intro.md`
+- `docs/tutorials/gui/09-project-manager-app.md`
+- `docs/tutorials/gui/10-image-generator-app.md`
+- `docs/tutorials/gui/11-local-knowledge-chatbot.md`
+- `docs/tutorials/gui/12-cloud-knowledge-chatbot.md`
+
+Run examples: `python examples/gui/utah_flux_hello.py`
+
+**Recipes:** `docs/recipes/README.md` (6 enhanced recipes with per-role lenses)
 
 ---
 
@@ -142,10 +156,10 @@ Each `utah` module is designed to make a legacy toolchain unnecessary.
 - Mechanism: Cymatic Resonance & Deictic Entanglement.
 - How it works: `CymaticResonator` translates audio geometry; `HolographicStenographer` binds audio to vision so deictic phrases like “this” get grounded in the current visual frame as 4D anchors.
 
-6) utah.ui — Telepathic Interfaces
-- Replaces: Gradio, Streamlit, Jupyter Notebooks.
-- Mechanism: Intent‑Driven Holography.
-- How it works: `OmniGlass` accepts raw backend variables and a feelings‑level description, projecting a WebGL/React surface instantly. `UtahNotebook` acts as an Autocatalytic Project Compiler for “vibe coding.”
+6) utah.ui — Utah-Flux, OmniGlass, UtahNotebook
+- Replaces: Gradio, Streamlit, Jupyter Notebooks (for internal tools).
+- Mechanism: Declarative `UtahFlux` desktop surfaces + intent metadata.
+- How it works: `UtahFlux` builds tkinter apps; templates ship project managers, image generators, and local/cloud chatbots. `OmniGlass.use_flux=True` launches flux; `UtahNotebook.export_reality()` emits runnable scaffolds.
 
 ---
 
@@ -159,11 +173,13 @@ Each `utah` module is designed to make a legacy toolchain unnecessary.
 - `CognitiveSwarm`: Textless multi‑agent coordination via tensors.
 - `UtahNotebook`: Compile entire applications from mixed “ingredients.”
 - `OmniGlass`: One‑line UI projection from intent.
+- **`UtahFlux` (Utah-Flux)**: Desktop GUI flux layer — PM apps, image generators, knowledge chatbots.
+- `LocalKnowledgeBridge` / `CloudKnowledgeBridge`: Offline and API knowledge for flux chatbots.
 
 ---
 
 ## Cookbooks & Code Recipes
-Welcome to the zero‑friction lab. Copy‑paste to feel the namespace.
+Welcome to the zero‑friction lab. Full catalog with **12 role lenses each**: `docs/recipes/README.md`
 
 ### Recipe 1: The Immortal Web Scraper
 Scrapers break when HTML shifts. With LazarusDaemon and OmniRetina, the script heals itself and parses visually.

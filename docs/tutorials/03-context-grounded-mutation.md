@@ -1,5 +1,7 @@
 # Tutorial 3: Context-Grounded Mutation
 
+> **Audience companions:** [docs/audiences/README.md](../audiences/README.md) — **Core-03**.
+
 ## Goal
 
 Use `RepositoryContextHarvester` to bias generation toward local project conventions.

@@ -1,5 +1,7 @@
 # Tutorial 1: First `; wishes` Mutation
 
+> **Audience companions:** [docs/audiences/README.md](../audiences/README.md) — see **Core-01** in your role guide.
+
 ## Goal
 
 Run a single in-place mutation and verify the compliance marker.

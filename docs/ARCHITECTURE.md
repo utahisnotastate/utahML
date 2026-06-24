@@ -18,6 +18,7 @@ This document maps modules, execution paths, and how production APIs relate to Z
 | `utah.evolution` | Genomes, topological pool, negentropic catalyst |
 | `utah.stenographer` | JSONL telemetry, holographic stenographer |
 | `utah.akashic_matrix` | **`AkashicResonanceMatrix`** knowledge precipitation |
+| `utah.ui` | **`UtahFlux`**, `OmniGlass`, `UtahNotebook`, knowledge bridges |
 | `utah.migrate` | Legacy project scaffolding |
 
 Importing `utah` runs `LazarusDaemon.ignite()` by default (global excepthook healing).
@@ -50,6 +51,20 @@ Input payload { intent, data? }
 ```
 
 See: `docs/tutorials/07-formon-cycle-pipeline.md` and `docs/technical/conventional-vs-utahml.md`.
+
+## Path C — Utah-Flux desktop GUI
+
+Best for: project manager apps, image generators, local/cloud knowledge chatbots.
+
+```
+UtahFlux widgets + callbacks
+    → optional UtahSingularityNexus / UtahSynthesisEngine / FluxKnowledgeBridge
+    → tkinter mainloop (examples/gui/)
+```
+
+Templates: `project_manager_template`, `image_generator_template`, `chatbot_template`.
+
+See: `docs/tutorials/gui/08-utah-flux-intro.md` through `12`, `docs/reference/FILE-REFERENCE.md`.
 
 ## Layer model
 

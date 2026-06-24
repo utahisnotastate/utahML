@@ -1,5 +1,7 @@
 # Tutorial 5: Immunity Kernel + Deploy Bundle
 
+> **Audience companions:** [docs/audiences/README.md](../audiences/README.md) — **Core-05**.
+
 ## Goal
 
 Use explicit self-healing routing and generate a hardware deployment bundle.

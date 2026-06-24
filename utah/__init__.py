@@ -1,5 +1,5 @@
 # [utahML/utah/__init__.py]
-__version__ = "1.3.0"
+__version__ = "1.4.0"
 
 from .akashic_matrix import AkashicResonanceMatrix
 from .core import (
@@ -41,7 +41,15 @@ from .data import (
     StreamVector,
     ZeroPointNetwork,
 )
-from .ui import OmniGlass, UtahNotebook
+from .ui import (
+    CloudKnowledgeBridge,
+    FluxKnowledgeBridge,
+    LocalKnowledgeBridge,
+    OmniGlass,
+    UtahFlux,
+    UtahNotebook,
+    Utah_Flux,
+)
 from .acoustic import (
     AcousticConceptEncoder,
     AudioSignalMatrixProcessor,

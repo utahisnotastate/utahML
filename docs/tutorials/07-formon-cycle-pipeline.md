@@ -1,5 +1,7 @@
 # Tutorial 7: Unified Formon Cycle Pipeline
 
+> **Audience companions:** [docs/audiences/README.md](../audiences/README.md) — **Core-07**.
+
 This tutorial runs the **single-call SOTA pipeline** that chains:
 
 `ChronoBuffer` → `OntologicalManifold` → `HiveMind` → `AkashicResonanceMatrix`

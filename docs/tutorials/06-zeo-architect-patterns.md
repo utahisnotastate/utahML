@@ -1,5 +1,7 @@
 # Tutorial 6: ZEO-Architect Off-Planet Patterns
 
+> **Audience companions:** [docs/audiences/README.md](../audiences/README.md) — **Core-06**.
+
 ## Goal
 
 Use the acausal, holographic, and ontological layers alongside classic utahML APIs.
